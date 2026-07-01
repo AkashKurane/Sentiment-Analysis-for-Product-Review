@@ -1,0 +1,11 @@
+streamlit
+flask
+pandas
+numpy
+scikit-learn
+nltk
+vaderSentiment
+wordcloud
+matplotlib
+mysql-connector-python
+joblib

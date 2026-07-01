@@ -1,47 +1,136 @@
-# 🎯 Product Review Sentiment Analysis & Spam Detection
+# 📊 Sentiment Analysis for Product Review
 
-A comprehensive, full-stack machine learning project designed to extract actionable insights from product reviews. This repository contains the tools to analyze sentiment, visualize key phrases, and automatically flag deceptive or spam reviews.
+## Overview
 
-## 🚀 Features
+Sentiment Analysis for Product Review is a Machine Learning and Natural Language Processing (NLP) based web application that analyzes customer reviews to determine their sentiment and identify spam or fake reviews. The project combines sentiment analysis, spam detection, keyword extraction, and interactive visualizations to help users better understand customer feedback. It includes a Streamlit dashboard, a Flask backend, and a web-based interface for data visualization. :contentReference[oaicite:0]{index=0}
 
-* **RESTful API (Flask):** A backend server that handles CSV/Excel dataset uploads, processes text using VADER sentiment analysis, and generates dynamic insights like WordClouds and keyword summaries.
-* **Dual Dashboards:** * **Streamlit App:** An interactive dashboard that connects directly to a MySQL database to filter reviews by product or keyword, displaying interactive charts, WordClouds, and TF-IDF key phrase extraction.
-    * **Web Dashboard:** A clean HTML/CSS/JS frontend utilizing Chart.js for visualizing sentiment distribution and keyword frequencies directly from user-uploaded files.
-* **Machine Learning Spam Detection:** An automated pipeline that trains a Random Forest Classifier using TF-IDF vectorization to identify and filter out deceptive reviews, achieving high accuracy on labeled datasets.
+---
 
-## 📂 Project Structure
+## Features
 
-* `app.py`: Streamlit dashboard for database-driven review analysis.
-* `backend/api_server.py`: Flask application providing sentiment analysis endpoints and file upload capabilities.
-* `train_spam_detector.py`: Scikit-learn script for training the spam detection model.
-* `website/`: Frontend assets including HTML, CSS, and JS for the web-based review dashboard.
+- Analyze product reviews using Natural Language Processing
+- Classify reviews as Positive, Neutral, or Negative using VADER
+- Detect spam or fake reviews using a Random Forest Classifier
+- Upload review datasets for analysis
+- Generate Word Clouds from review text
+- Extract important keywords using TF-IDF
+- Visualize review insights through interactive charts
+- Store and retrieve review data using MySQL
+- Interactive dashboard built with Streamlit
 
-## 🛠️ Technologies Used
+---
 
-* **Backend & Data Processing:** Python, Flask, Pandas, MySQL Connector
-* **Machine Learning & NLP:** Scikit-Learn (Random Forest, TF-IDF), VADER Sentiment, WordCloud
-* **Frontend Data Visualization:** Streamlit, Matplotlib, Chart.js, HTML5/CSS3
+## Technologies Used
 
-## ⚙️ Setup & Installation
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- Chart.js
 
-1. **Install Dependencies:**
-   Ensure you have Python installed, then install the required libraries:
-   ```bash
-   pip install streamlit pandas mysql-connector-python matplotlib wordcloud scikit-learn flask flask-cors joblib
-   ```
-2. **Database Configuration:**
-   The Streamlit app expects a MySQL database named `product_reviews_db` running on `localhost` port `3307`. Ensure your local database matches these credentials or update `app.py`.
-3. **Train the Spam Detector:**
-   Before predicting spam, run the training script to generate the `.joblib` model files:
-   ```bash
-   python train_spam_detector.py
-   ```
-4. **Run the Flask Backend:**
-   Start the API server to handle file uploads and sentiment routing:
-   ```bash
-   python backend/api_server.py
-   ```
-5. **Run the Dashboards:**
-   * For the Streamlit app: `streamlit run app.py`
-   * For the Web Dashboard: Open `website/index.html` in your browser.
+### Backend
+- Python
+- Flask
+- Streamlit
 
+### Machine Learning & NLP
+- Scikit-Learn
+- Random Forest Classifier
+- TF-IDF Vectorizer
+- VADER Sentiment Analyzer
+- Pandas
+- NumPy
+- WordCloud
+
+### Database
+- MySQL
+
+---
+
+## Project Structure
+
+```
+Sentiment-Analysis-for-Product-Review
+│
+├── backend/
+├── website/
+├── spam_data/
+├── app.py
+├── database_storage.py
+├── export_to_json.py
+├── load_data.py
+├── spam_detection_prep.py
+├── train_spam_detector.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+---
+
+## Working
+
+1. Load the product review dataset.
+2. Clean and preprocess review text.
+3. Convert text into numerical features using TF-IDF.
+4. Detect spam reviews using the trained Random Forest model.
+5. Perform sentiment analysis using the VADER sentiment analyzer.
+6. Store and retrieve processed review data from MySQL.
+7. Display results through the Streamlit dashboard and web interface with interactive charts and visualizations.
+
+---
+
+## Modules
+
+- Review Data Processing
+- Sentiment Analysis
+- Spam Review Detection
+- Keyword Extraction
+- Word Cloud Generation
+- Dashboard and Data Visualization
+- Database Management
+
+---
+
+## Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/AkashKurane/Sentiment-Analysis-for-Product-Review.git
+cd Sentiment-Analysis-for-Product-Review
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Train the Spam Detection Model
+
+```bash
+python train_spam_detector.py
+```
+
+### Run the Application
+
+```bash
+streamlit run app.py
+```
+
+> **Note:** The application requires a configured MySQL database before running successfully.
+
+---
+
+## Output
+
+The application provides:
+
+- Product review sentiment classification
+- Spam/Fake review detection
+- Sentiment distribution
+- Keyword extraction
+- Word Cloud visualization
+- Interactive charts and dashboards
+- Customer feedback insights
