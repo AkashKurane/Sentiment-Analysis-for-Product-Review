@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎯 Sentiment Review Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="images/logo.png" alt="logo" height="40" />
+        <h1>Sentiment Review Dashboard</h1>
+      </div>
+    </header>
+
+    <section class="upload-section">
+      <h2>📤 Upload Your Review Dataset</h2>
+      <input type="file" id="fileInput" />
+      <button id="analyzeBtn">Analyze File</button>
+      <p id="statusMsg" class="status"></p>
+    </section>
+
+    <section class="stats">
+      <div class="card total">
+        <h3>Total Reviews</h3>
+        <p id="totalCount">0</p>
+      </div>
+      <div class="card positive">
+        <h3>Positive</h3>
+        <p id="positiveCount">0</p>
+      </div>
+      <div class="card negative">
+        <h3>Negative</h3>
+        <p id="negativeCount">0</p>
+      </div>
+      <div class="card neutral">
+        <h3>Neutral</h3>
+        <p id="neutralCount">0</p>
+      </div>
+    </section>
+
+    <section class="charts">
+      <div class="chart-container">
+        <h3>📊 Sentiment Distribution</h3>
+        <canvas id="sentimentChart"></canvas>
+      </div>
+      <div class="chart-container">
+        <h3>🌟 Keyword Frequency Comparison</h3>
+        <canvas id="keywordChart"></canvas>
+      </div>
+    </section>
+
+    <section class="keywords">
+      <div class="keyword-box">
+        <h3>🌿 Top Positive Keywords</h3>
+        <div id="positiveKeywords" class="keyword-list"></div>
+      </div>
+      <div class="keyword-box">
+        <h3>🔥 Top Negative Keywords</h3>
+        <div id="negativeKeywords" class="keyword-list"></div>
+      </div>
+    </section>
+
+    <section class="samples">
+      <h3>📝 Sample Reviews</h3>
+      <table id="sampleReviews">
+        <tr>
+          <th>#</th>
+          <th>Review Text</th>
+          <th>Predicted Sentiment</th>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      <p>© 2025 Sentiment Analysis Dashboard</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

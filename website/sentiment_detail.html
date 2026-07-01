@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sentiment Insights</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero small">
+    <div class="hero-inner">
+      <h1>Sentiment Insights</h1>
+      <button onclick="window.location.href='index.html'">← Back</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="messageArea"></div>
+
+    <section id="positiveSection" class="insight-section">
+      <h2>Positive</h2>
+      <canvas id="posChart"></canvas>
+      <h3>Samples</h3>
+      <table class="review-table">
+        <thead><tr><th>#</th><th>Review</th><th>Sentiment</th></tr></thead>
+        <tbody id="posSamples"></tbody>
+      </table>
+    </section>
+
+    <section id="negativeSection" class="insight-section">
+      <h2>Negative</h2>
+      <canvas id="negChart"></canvas>
+      <h3>Samples</h3>
+      <table class="review-table">
+        <thead><tr><th>#</th><th>Review</th><th>Sentiment</th></tr></thead>
+        <tbody id="negSamples"></tbody>
+      </table>
+    </section>
+
+    <section id="neutralSection" class="insight-section">
+      <h2>Neutral</h2>
+      <canvas id="neuChart"></canvas>
+      <h3>Samples</h3>
+      <table class="review-table">
+        <thead><tr><th>#</th><th>Review</th><th>Sentiment</th></tr></thead>
+        <tbody id="neuSamples"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/sentiment_detail.js"></script>
+</body>
+</html>
