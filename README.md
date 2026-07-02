@@ -2,7 +2,7 @@
 
 ## Overview
 
-Sentiment Analysis for Product Review is a Machine Learning and Natural Language Processing (NLP) based web application that analyzes customer reviews to determine their sentiment and identify spam or fake reviews. The project combines sentiment analysis, spam detection, keyword extraction, and interactive visualizations to help users better understand customer feedback. It includes a Streamlit dashboard, a Flask backend, and a web-based interface for data visualization. :contentReference[oaicite:0]{index=0}
+Sentiment Analysis for Product Review is a Machine Learning and Natural Language Processing (NLP) based web application that analyzes customer reviews to determine their sentiment and identify spam or fake reviews. The project combines sentiment analysis, spam detection, keyword extraction, and interactive visualizations to help users better understand customer feedback. It includes a Streamlit dashboard, a Flask backend, and a web-based interface for data visualization.
 
 ---
 
